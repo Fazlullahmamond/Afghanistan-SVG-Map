@@ -6,4 +6,4 @@ Explore Afghanistan's provinces, discover their capitals, view population estima
 
 ## 📸 Screenshot
 
-![Afghanistan Interactive SVG Map](screenshot.png)
+![Afghanistan Interactive SVG Map](screenshot.jpg)
